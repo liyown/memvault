@@ -1,7 +1,7 @@
 # Release Process
 
 The public repository is [liyown/memvault](https://github.com/liyown/memvault).
-Homebrew packages live in [liyown/homebrew-tap](https://github.com/liyown/homebrew-tap).
+Homebrew packages live in [becomeopc/homebrew-tap](https://github.com/becomeopc/homebrew-tap).
 
 ## Publish a version
 
@@ -32,8 +32,8 @@ stable Homebrew formula. Install prereleases by explicitly setting `VERSION`.
 ## Install and verify
 
 ```sh
-brew install liyown/tap/memvault
-brew test liyown/tap/memvault
+brew install becomeopc/tap/memvault
+brew test becomeopc/tap/memvault
 
 curl -fsSL https://github.com/liyown/memvault/releases/latest/download/install.sh -o install.sh
 INSTALL_DIR="$(mktemp -d)/bin" bash install.sh

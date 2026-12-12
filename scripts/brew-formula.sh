@@ -26,4 +26,4 @@ sed \
   -e "s/SHA256_LINUX_ARM64_PLACEHOLDER/${SHA_LINUX_ARM64}/" \
   -e "s/SHA256_LINUX_AMD64_PLACEHOLDER/${SHA_LINUX_AMD64}/" \
   homebrew/memvault.rb.in > "$FORMULA_OUT"
-echo "Generated $FORMULA_OUT for liyown/homebrew-tap"
+echo "Generated $FORMULA_OUT for becomeopc/homebrew-tap"

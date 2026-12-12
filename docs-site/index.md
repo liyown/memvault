@@ -44,7 +44,7 @@ features:
 
 ```sh
 # Install via Homebrew (macOS)
-brew install liyown/tap/memvault
+brew install becomeopc/tap/memvault
 
 # Initialize your vault
 memvault setup --root ~/my-memory-vault
