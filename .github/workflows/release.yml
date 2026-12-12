@@ -77,7 +77,7 @@ jobs:
 
             Homebrew (macOS / Linux):
             ```sh
-            brew install liyown/tap/memvault
+            brew install becomeopc/tap/memvault
             ```
 
             Shell installer (latest stable release, SHA-256 verified):
@@ -95,7 +95,7 @@ jobs:
       - name: Checkout tap
         uses: actions/checkout@v4
         with:
-          repository: liyown/homebrew-tap
+          repository: becomeopc/homebrew-tap
           ref: main
           ssh-key: ${{ secrets.HOMEBREW_TAP_DEPLOY_KEY }}
           path: tap

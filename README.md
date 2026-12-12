@@ -80,7 +80,7 @@ Unlike cloud-based memory services like [Mem0](https://github.com/mem0ai/mem0) o
 ### Homebrew (macOS / Linux)
 
 ```sh
-brew install liyown/tap/memvault
+brew install becomeopc/tap/memvault
 ```
 
 ### Shell installer (macOS / Linux / Git Bash on Windows)
