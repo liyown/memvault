@@ -77,13 +77,7 @@ Unlike cloud-based memory services like [Mem0](https://github.com/mem0ai/mem0) o
 
 ## Installation
 
-### Homebrew (macOS / Linux)
-
-```sh
-brew install becomeopc/tap/memvault
-```
-
-### Shell installer (macOS / Linux / Git Bash on Windows)
+### Shell installer (Recommended, macOS / Linux / Git Bash on Windows)
 
 ```sh
 curl -fsSL https://github.com/liyown/memvault/releases/latest/download/install.sh | bash
@@ -99,6 +93,14 @@ To choose a version or directory, download the script and set its options:
 ```sh
 curl -fsSL https://github.com/liyown/memvault/releases/latest/download/install.sh -o install.sh
 VERSION=0.1.0 INSTALL_DIR="$HOME/.local/bin" bash install.sh
+```
+
+### Homebrew (Optional, macOS / Linux)
+
+If you prefer managing CLI tools with Homebrew:
+
+```sh
+brew install becomeopc/tap/memvault
 ```
 
 ### Manual download
