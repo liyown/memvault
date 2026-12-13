@@ -77,13 +77,26 @@ Unlike cloud-based memory services like [Mem0](https://github.com/mem0ai/mem0) o
 
 ## Installation
 
-### Homebrew (macOS / Linux)
+Install Memvault via Homebrew (macOS / Linux):
 
 ```sh
 brew install becomeopc/tap/memvault
 ```
 
-### Shell installer (macOS / Linux / Git Bash on Windows)
+### Fallback: GitHub Releases
+
+If you do not use Homebrew (or are on Windows), download pre-built binaries from
+[GitHub Releases](https://github.com/liyown/memvault/releases), which includes
+macOS and Linux archives for ARM64 and AMD64, a Windows AMD64 ZIP, and
+`SHA256SUMS`. Verify the archive against `SHA256SUMS` before extracting and
+installing the binary.
+
+### Other Installation Methods
+
+<details>
+<summary>Shell installer and Build from source</summary>
+
+#### Shell installer (macOS / Linux / Git Bash on Windows)
 
 ```sh
 curl -fsSL https://github.com/liyown/memvault/releases/latest/download/install.sh | bash
@@ -101,13 +114,7 @@ curl -fsSL https://github.com/liyown/memvault/releases/latest/download/install.s
 VERSION=0.1.0 INSTALL_DIR="$HOME/.local/bin" bash install.sh
 ```
 
-### Manual download
-
-[Releases](https://github.com/liyown/memvault/releases) includes macOS and Linux
-archives for ARM64 and AMD64, a Windows AMD64 ZIP, and `SHA256SUMS`. Verify the
-archive against `SHA256SUMS` before extracting and installing the binary.
-
-### Build from Source
+#### Build from Source
 
 Requires Go 1.26+, Node.js 20.19+/22.12+, npm:
 
@@ -117,6 +124,8 @@ cd memvault
 make build
 make install
 ```
+
+</details>
 
 ---
 
